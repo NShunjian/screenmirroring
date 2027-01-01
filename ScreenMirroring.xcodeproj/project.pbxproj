@@ -1,0 +1,558 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		037D4FBE92EB22E5105D945B /* PCMCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13F94B7C0D2E4411D8295F8 /* PCMCodec.swift */; };
+		0A01A835ED41E47B587E69BD /* AudioFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 902C13876DBD5523124F6B15 /* AudioFormat.swift */; };
+		0EED2E36240A9505326698EA /* BroadcastLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8F212E40A9123BF1216B35D /* BroadcastLog.swift */; };
+		103EC004754CF8340AD57CA1 /* NetworkInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0208D5458C6D7AEAA54642F /* NetworkInfo.swift */; };
+		2172EFD91B907665F6AF6668 /* StreamClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D741D3C78FB44C6DA29808 /* StreamClient.swift */; };
+		23A43AFCB5F52D8E543473A8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD29A62DB3705BEE1EE9E295 /* ContentView.swift */; };
+		28B3620437904FEB96E65F9E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1B6B66B8A774DCF2AA5AD236 /* Assets.xcassets */; };
+		29498E8CB8CC6B9B98A8638B /* iPhoneMirrorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C9AA50D503DDAD99E06B38B /* iPhoneMirrorApp.swift */; };
+		29E0264D1C22D4A276392228 /* MirrorClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33D56C6E9E6AFDB894E7FA13 /* MirrorClient.swift */; };
+		2C4669D71AED8D2ABD0004E2 /* AudioFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 902C13876DBD5523124F6B15 /* AudioFormat.swift */; };
+		2CE25D5EDC6924C598B00D1F /* SubnetScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39F5693C595AB59A5A969F87 /* SubnetScanner.swift */; };
+		3086F7492BC6F642B423F5B2 /* WireProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5255A56B3755529B4D99C9D4 /* WireProtocol.swift */; };
+		45483985BDA1FA5741BFE27A /* ScreenMirrorBroadcast.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 731A642AC621738777C93488 /* ScreenMirrorBroadcast.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		54DFC3289917A2ACA4268856 /* WireProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5255A56B3755529B4D99C9D4 /* WireProtocol.swift */; };
+		631D144AF2B47E8F6841B70D /* FrameEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C057C3DDAE8C3FAD4DE404A /* FrameEncoder.swift */; };
+		6FA72CBFC9D02C813F192B19 /* MacReceiverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B092AFE5219CB86C49CA5280 /* MacReceiverApp.swift */; };
+		7EFA3D9E9891C4094E051CE5 /* ProbeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B33814056A285B8A4F3BEC4 /* ProbeClient.swift */; };
+		80AAE9908125250D7F856C1B /* WireProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5255A56B3755529B4D99C9D4 /* WireProtocol.swift */; };
+		812815742130BA960597CF53 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9F94FC18253F5F6BE304DD98 /* Assets.xcassets */; };
+		81BA83763F33E3179C60B7DF /* QRCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F4C78E7506D7EBE9A9A7758 /* QRCodeView.swift */; };
+		86DFCB5970108DE6FCCEFED2 /* AudioFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 902C13876DBD5523124F6B15 /* AudioFormat.swift */; };
+		982A914527D6DDA8DA37A3D2 /* BroadcastProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C48CDEE7342E2AE88CE918DE /* BroadcastProcessor.swift */; };
+		9A5D0680B19BE6774178DC96 /* SystemVolumeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73A7BFD24D1B101DA294923D /* SystemVolumeController.swift */; };
+		9C2CFBD2D3C113623AAF1CEB /* H264Encoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90D1424C5E03FDABAF7696FF /* H264Encoder.swift */; };
+		A054C8669B3D47E5CDBF8CBB /* WallpaperBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CBA69EC8DB5170B71376825 /* WallpaperBackground.swift */; };
+		A87BFEE4281D0AA467FB96B2 /* MirrorCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51A58928E1760851F9DCE63 /* MirrorCanvas.swift */; };
+		A98DBE9F242433E51E3B28BF /* StreamServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B68ED4A5C24296969A3014E /* StreamServer.swift */; };
+		AA22C795F9398C673136D09F /* CapturePipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E80318A0E1858DE2AA42B7 /* CapturePipeline.swift */; };
+		BF9E2139252FD4A18D6C2F1C /* H264Decoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBEDC58F3EE73C76DDBAB61 /* H264Decoder.swift */; };
+		C7926C7E3846BA3618576C55 /* StreamClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D741D3C78FB44C6DA29808 /* StreamClient.swift */; };
+		E2A297C202609A5F4CC3E003 /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1D8843AE5ABB4E9F126A70 /* AudioPlayer.swift */; };
+		E4106BC2C59AB51AF8033552 /* AudioSender.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1FE78EE5A3047F3A512A55C /* AudioSender.swift */; };
+		ED56E12775FA2D82B0CDFD23 /* PCMCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13F94B7C0D2E4411D8295F8 /* PCMCodec.swift */; };
+		FDA1B2FF68374C78E49A5BBA /* AudioSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA622EDDD0F20E3F729616B9 /* AudioSampler.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3E115F14375FC5A4631145B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 82FD59C82ECB6CCB21AD2618 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F17F2E5DF2E9A3D18C8BD73B;
+			remoteInfo = iPhoneBroadcast;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C8765538D8448700143C5805 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				45483985BDA1FA5741BFE27A /* ScreenMirrorBroadcast.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0CBA69EC8DB5170B71376825 /* WallpaperBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperBackground.swift; sourceTree = "<group>"; };
+		1B6B66B8A774DCF2AA5AD236 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1C9AA50D503DDAD99E06B38B /* iPhoneMirrorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhoneMirrorApp.swift; sourceTree = "<group>"; };
+		24195B0040313392F95364FE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2B33814056A285B8A4F3BEC4 /* ProbeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbeClient.swift; sourceTree = "<group>"; };
+		33D56C6E9E6AFDB894E7FA13 /* MirrorClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MirrorClient.swift; sourceTree = "<group>"; };
+		39F5693C595AB59A5A969F87 /* SubnetScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubnetScanner.swift; sourceTree = "<group>"; };
+		5255A56B3755529B4D99C9D4 /* WireProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WireProtocol.swift; sourceTree = "<group>"; };
+		58707B3B13280DDB1BC3A92C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5B68ED4A5C24296969A3014E /* StreamServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamServer.swift; sourceTree = "<group>"; };
+		6D9680905CAA10A4F80739C7 /* iPhoneBroadcast.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = iPhoneBroadcast.entitlements; sourceTree = "<group>"; };
+		6DBEDC58F3EE73C76DDBAB61 /* H264Decoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = H264Decoder.swift; sourceTree = "<group>"; };
+		6F4C78E7506D7EBE9A9A7758 /* QRCodeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeView.swift; sourceTree = "<group>"; };
+		731A642AC621738777C93488 /* ScreenMirrorBroadcast.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScreenMirrorBroadcast.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		73A7BFD24D1B101DA294923D /* SystemVolumeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemVolumeController.swift; sourceTree = "<group>"; };
+		74D741D3C78FB44C6DA29808 /* StreamClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamClient.swift; sourceTree = "<group>"; };
+		80B942ED4DA7383C3D4BA3FF /* iPhoneMirror.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = iPhoneMirror.entitlements; sourceTree = "<group>"; };
+		80E80318A0E1858DE2AA42B7 /* CapturePipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturePipeline.swift; sourceTree = "<group>"; };
+		8693335E745AD434BE781AB1 /* MacReceiver.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = MacReceiver.app; path = ScreenMirrorReceiver.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A1D8843AE5ABB4E9F126A70 /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
+		8A9DFA779F467BA39788D294 /* ScreenMirror.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScreenMirror.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C057C3DDAE8C3FAD4DE404A /* FrameEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameEncoder.swift; sourceTree = "<group>"; };
+		902C13876DBD5523124F6B15 /* AudioFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioFormat.swift; sourceTree = "<group>"; };
+		90D1424C5E03FDABAF7696FF /* H264Encoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = H264Encoder.swift; sourceTree = "<group>"; };
+		9F94FC18253F5F6BE304DD98 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A8F212E40A9123BF1216B35D /* BroadcastLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BroadcastLog.swift; sourceTree = "<group>"; };
+		B0208D5458C6D7AEAA54642F /* NetworkInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkInfo.swift; sourceTree = "<group>"; };
+		B092AFE5219CB86C49CA5280 /* MacReceiverApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacReceiverApp.swift; sourceTree = "<group>"; };
+		B1FE78EE5A3047F3A512A55C /* AudioSender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSender.swift; sourceTree = "<group>"; };
+		C48CDEE7342E2AE88CE918DE /* BroadcastProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BroadcastProcessor.swift; sourceTree = "<group>"; };
+		CD29A62DB3705BEE1EE9E295 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DF6648658D3DE8AE58B5DFC0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E13F94B7C0D2E4411D8295F8 /* PCMCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PCMCodec.swift; sourceTree = "<group>"; };
+		F51A58928E1760851F9DCE63 /* MirrorCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MirrorCanvas.swift; sourceTree = "<group>"; };
+		FA622EDDD0F20E3F729616B9 /* AudioSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSampler.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1F4C34932D46084762B3D47B /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				902C13876DBD5523124F6B15 /* AudioFormat.swift */,
+				E13F94B7C0D2E4411D8295F8 /* PCMCodec.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		5541B9E66B72AF51B13782B3 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				CD29A62DB3705BEE1EE9E295 /* ContentView.swift */,
+				F51A58928E1760851F9DCE63 /* MirrorCanvas.swift */,
+				6F4C78E7506D7EBE9A9A7758 /* QRCodeView.swift */,
+				0CBA69EC8DB5170B71376825 /* WallpaperBackground.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		5D124861F3EBA223D66A4342 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1F4C34932D46084762B3D47B /* Audio */,
+				80B689DB0B9329D7A4EA539B /* iOS */,
+				5255A56B3755529B4D99C9D4 /* WireProtocol.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		80B689DB0B9329D7A4EA539B /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				FA622EDDD0F20E3F729616B9 /* AudioSampler.swift */,
+				B1FE78EE5A3047F3A512A55C /* AudioSender.swift */,
+				80E80318A0E1858DE2AA42B7 /* CapturePipeline.swift */,
+				8C057C3DDAE8C3FAD4DE404A /* FrameEncoder.swift */,
+				90D1424C5E03FDABAF7696FF /* H264Encoder.swift */,
+				74D741D3C78FB44C6DA29808 /* StreamClient.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		975684E14F9C4789C49073A0 /* Server */ = {
+			isa = PBXGroup;
+			children = (
+				8A1D8843AE5ABB4E9F126A70 /* AudioPlayer.swift */,
+				6DBEDC58F3EE73C76DDBAB61 /* H264Decoder.swift */,
+				33D56C6E9E6AFDB894E7FA13 /* MirrorClient.swift */,
+				B0208D5458C6D7AEAA54642F /* NetworkInfo.swift */,
+				5B68ED4A5C24296969A3014E /* StreamServer.swift */,
+			);
+			path = Server;
+			sourceTree = "<group>";
+		};
+		A410EB4E9D0F921650CD841C /* iPhoneBroadcast */ = {
+			isa = PBXGroup;
+			children = (
+				A8F212E40A9123BF1216B35D /* BroadcastLog.swift */,
+				C48CDEE7342E2AE88CE918DE /* BroadcastProcessor.swift */,
+				24195B0040313392F95364FE /* Info.plist */,
+				6D9680905CAA10A4F80739C7 /* iPhoneBroadcast.entitlements */,
+				39F5693C595AB59A5A969F87 /* SubnetScanner.swift */,
+			);
+			path = iPhoneBroadcast;
+			sourceTree = "<group>";
+		};
+		B47197BA0120400F65488E82 /* MacReceiver */ = {
+			isa = PBXGroup;
+			children = (
+				975684E14F9C4789C49073A0 /* Server */,
+				5541B9E66B72AF51B13782B3 /* View */,
+				1B6B66B8A774DCF2AA5AD236 /* Assets.xcassets */,
+				58707B3B13280DDB1BC3A92C /* Info.plist */,
+				B092AFE5219CB86C49CA5280 /* MacReceiverApp.swift */,
+			);
+			path = MacReceiver;
+			sourceTree = "<group>";
+		};
+		C934D2CF5BCFB14FCD1BCB1B /* iPhoneMirror */ = {
+			isa = PBXGroup;
+			children = (
+				9F94FC18253F5F6BE304DD98 /* Assets.xcassets */,
+				DF6648658D3DE8AE58B5DFC0 /* Info.plist */,
+				80B942ED4DA7383C3D4BA3FF /* iPhoneMirror.entitlements */,
+				1C9AA50D503DDAD99E06B38B /* iPhoneMirrorApp.swift */,
+				2B33814056A285B8A4F3BEC4 /* ProbeClient.swift */,
+				73A7BFD24D1B101DA294923D /* SystemVolumeController.swift */,
+			);
+			path = iPhoneMirror;
+			sourceTree = "<group>";
+		};
+		CD74D76AAC27B7722E3023AF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				731A642AC621738777C93488 /* ScreenMirrorBroadcast.appex */,
+				8A9DFA779F467BA39788D294 /* ScreenMirror.app */,
+				8693335E745AD434BE781AB1 /* MacReceiver.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FC30D80A97BBB57B727C8254 = {
+			isa = PBXGroup;
+			children = (
+				A410EB4E9D0F921650CD841C /* iPhoneBroadcast */,
+				C934D2CF5BCFB14FCD1BCB1B /* iPhoneMirror */,
+				B47197BA0120400F65488E82 /* MacReceiver */,
+				5D124861F3EBA223D66A4342 /* Shared */,
+				CD74D76AAC27B7722E3023AF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		890924BE0FC36D926801E302 /* iPhoneMirror */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 87A6BC513930A5F650947990 /* Build configuration list for PBXNativeTarget "iPhoneMirror" */;
+			buildPhases = (
+				DB12AF7F63EDD9511129D4B0 /* Sources */,
+				49E63318C87AE2372388A71D /* Resources */,
+				C8765538D8448700143C5805 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				488D9F480526CB0C4E22E922 /* PBXTargetDependency */,
+			);
+			name = iPhoneMirror;
+			productName = iPhoneMirror;
+			productReference = 8A9DFA779F467BA39788D294 /* ScreenMirror.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F17F2E5DF2E9A3D18C8BD73B /* iPhoneBroadcast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECB9C9EC1BC9B92FC840A0D0 /* Build configuration list for PBXNativeTarget "iPhoneBroadcast" */;
+			buildPhases = (
+				4FCE1B41D89D72D806E38168 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iPhoneBroadcast;
+			productName = iPhoneBroadcast;
+			productReference = 731A642AC621738777C93488 /* ScreenMirrorBroadcast.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FC7316985F3FAB2FFC3CA43B /* MacReceiver */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF04E5F339C755556A0423EA /* Build configuration list for PBXNativeTarget "MacReceiver" */;
+			buildPhases = (
+				2F9836C24B709F20F67D48E6 /* Sources */,
+				A361FC0C586138902D4E6E86 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MacReceiver;
+			productName = MacReceiver;
+			productReference = 8693335E745AD434BE781AB1 /* MacReceiver.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		82FD59C82ECB6CCB21AD2618 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					890924BE0FC36D926801E302 = {
+						ProvisioningStyle = Automatic;
+					};
+					F17F2E5DF2E9A3D18C8BD73B = {
+						ProvisioningStyle = Automatic;
+					};
+					FC7316985F3FAB2FFC3CA43B = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 7493C9766251BC8CB1F42DCF /* Build configuration list for PBXProject "ScreenMirroring" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FC30D80A97BBB57B727C8254;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FC7316985F3FAB2FFC3CA43B /* MacReceiver */,
+				F17F2E5DF2E9A3D18C8BD73B /* iPhoneBroadcast */,
+				890924BE0FC36D926801E302 /* iPhoneMirror */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		49E63318C87AE2372388A71D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				812815742130BA960597CF53 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A361FC0C586138902D4E6E86 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28B3620437904FEB96E65F9E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2F9836C24B709F20F67D48E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				86DFCB5970108DE6FCCEFED2 /* AudioFormat.swift in Sources */,
+				E2A297C202609A5F4CC3E003 /* AudioPlayer.swift in Sources */,
+				23A43AFCB5F52D8E543473A8 /* ContentView.swift in Sources */,
+				BF9E2139252FD4A18D6C2F1C /* H264Decoder.swift in Sources */,
+				6FA72CBFC9D02C813F192B19 /* MacReceiverApp.swift in Sources */,
+				A87BFEE4281D0AA467FB96B2 /* MirrorCanvas.swift in Sources */,
+				29E0264D1C22D4A276392228 /* MirrorClient.swift in Sources */,
+				103EC004754CF8340AD57CA1 /* NetworkInfo.swift in Sources */,
+				ED56E12775FA2D82B0CDFD23 /* PCMCodec.swift in Sources */,
+				81BA83763F33E3179C60B7DF /* QRCodeView.swift in Sources */,
+				A98DBE9F242433E51E3B28BF /* StreamServer.swift in Sources */,
+				A054C8669B3D47E5CDBF8CBB /* WallpaperBackground.swift in Sources */,
+				3086F7492BC6F642B423F5B2 /* WireProtocol.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FCE1B41D89D72D806E38168 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A01A835ED41E47B587E69BD /* AudioFormat.swift in Sources */,
+				FDA1B2FF68374C78E49A5BBA /* AudioSampler.swift in Sources */,
+				E4106BC2C59AB51AF8033552 /* AudioSender.swift in Sources */,
+				0EED2E36240A9505326698EA /* BroadcastLog.swift in Sources */,
+				982A914527D6DDA8DA37A3D2 /* BroadcastProcessor.swift in Sources */,
+				AA22C795F9398C673136D09F /* CapturePipeline.swift in Sources */,
+				631D144AF2B47E8F6841B70D /* FrameEncoder.swift in Sources */,
+				9C2CFBD2D3C113623AAF1CEB /* H264Encoder.swift in Sources */,
+				037D4FBE92EB22E5105D945B /* PCMCodec.swift in Sources */,
+				C7926C7E3846BA3618576C55 /* StreamClient.swift in Sources */,
+				2CE25D5EDC6924C598B00D1F /* SubnetScanner.swift in Sources */,
+				80AAE9908125250D7F856C1B /* WireProtocol.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB12AF7F63EDD9511129D4B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C4669D71AED8D2ABD0004E2 /* AudioFormat.swift in Sources */,
+				7EFA3D9E9891C4094E051CE5 /* ProbeClient.swift in Sources */,
+				2172EFD91B907665F6AF6668 /* StreamClient.swift in Sources */,
+				9A5D0680B19BE6774178DC96 /* SystemVolumeController.swift in Sources */,
+				54DFC3289917A2ACA4268856 /* WireProtocol.swift in Sources */,
+				29498E8CB8CC6B9B98A8638B /* iPhoneMirrorApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		488D9F480526CB0C4E22E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F17F2E5DF2E9A3D18C8BD73B /* iPhoneBroadcast */;
+			targetProxy = 3E115F14375FC5A4631145B6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6DAE8C0D2FEEB866358AD603 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = KPQEGUUM6D;
+				INFOPLIST_FILE = iPhoneBroadcast/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenmirroring.phone.broadcast;
+				PRODUCT_NAME = ScreenMirrorBroadcast;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		81E82C6FE5AF003F5686E431 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				DEVELOPMENT_TEAM = KPQEGUUM6D;
+				INFOPLIST_FILE = iPhoneMirror/Info.plist;
+				INFOPLIST_KEY_UIStatusBarHidden = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenmirroring.phone;
+				PRODUCT_NAME = ScreenMirror;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		89550792F3636736D19599A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8B284EE6E18E55EAB8B0217E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = KPQEGUUM6D;
+				INFOPLIST_FILE = iPhoneBroadcast/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenmirroring.phone.broadcast;
+				PRODUCT_NAME = ScreenMirrorBroadcast;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8DE2F4A34363F607C9B0B6E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				DEVELOPMENT_TEAM = KPQEGUUM6D;
+				INFOPLIST_FILE = iPhoneMirror/Info.plist;
+				INFOPLIST_KEY_UIStatusBarHidden = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenmirroring.phone;
+				PRODUCT_NAME = ScreenMirror;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9508C6841F7E8C93D57919D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9E48A71E22C7A48311E9965D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = MacReceiver/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenmirroring.receiver;
+				PRODUCT_NAME = ScreenMirrorReceiver;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+			};
+			name = Debug;
+		};
+		E703A4F4E2FF0A084D2E515D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = MacReceiver/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenmirroring.receiver;
+				PRODUCT_NAME = ScreenMirrorReceiver;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7493C9766251BC8CB1F42DCF /* Build configuration list for PBXProject "ScreenMirroring" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9508C6841F7E8C93D57919D7 /* Debug */,
+				89550792F3636736D19599A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		87A6BC513930A5F650947990 /* Build configuration list for PBXNativeTarget "iPhoneMirror" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81E82C6FE5AF003F5686E431 /* Debug */,
+				8DE2F4A34363F607C9B0B6E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BF04E5F339C755556A0423EA /* Build configuration list for PBXNativeTarget "MacReceiver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E48A71E22C7A48311E9965D /* Debug */,
+				E703A4F4E2FF0A084D2E515D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ECB9C9EC1BC9B92FC840A0D0 /* Build configuration list for PBXNativeTarget "iPhoneBroadcast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DAE8C0D2FEEB866358AD603 /* Debug */,
+				8B284EE6E18E55EAB8B0217E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 82FD59C82ECB6CCB21AD2618 /* Project object */;
+}
