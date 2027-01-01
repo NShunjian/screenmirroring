@@ -1,0 +1,153 @@
+name: ScreenMirroring
+options:
+  bundleIdPrefix: com.screenmirroring
+  deploymentTarget:
+    iOS: "16.0"
+    macOS: "14.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  generateEmptyDirectories: false
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+  # ---------- Mac 端：接收并显示手机画面 ----------
+  MacReceiver:
+    type: application
+    platform: macOS
+    sources:
+      - path: MacReceiver
+      - path: Shared
+        excludes:
+          - "iOS/**"
+    settings:
+      base:
+        PRODUCT_NAME: ScreenMirrorReceiver
+        PRODUCT_BUNDLE_IDENTIFIER: com.screenmirroring.receiver
+        SDKROOT: macosx
+        SUPPORTED_PLATFORMS: macosx
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_APP_SANDBOX: NO
+        CODE_SIGN_IDENTITY: "-"
+        COMBINE_HIDPI_IMAGES: YES
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+    info:
+      path: MacReceiver/Info.plist
+      properties:
+        CFBundleDisplayName: 投屏接收器
+        CFBundleName: ScreenMirrorReceiver
+        LSMinimumSystemVersion: "14.0"
+        NSHighResolutionCapable: true
+        NSPrincipalClass: NSApplication
+        NSLocalNetworkUsageDescription: 需要访问本地网络，才能在同一 Wi-Fi 下接收 iPhone 的投屏画面。
+        NSBonjourServices:
+          - _mirrorscreen._tcp
+
+  # ---------- iPhone 端：采集并上传画面 ----------
+  iPhoneMirror:
+    type: application
+    platform: iOS
+    sources:
+      - path: iPhoneMirror
+      - path: Shared
+        excludes:
+          # 这些是「App 内采集」用的代码，App 端已经不需要了
+          # （画面由广播扩展独占采集上传）。
+          # 广播扩展那边还要用，所以只在 iPhoneMirror 目标里排除。
+          - "iOS/CapturePipeline.swift"
+          - "iOS/AudioSampler.swift"
+          - "iOS/AudioSender.swift"
+          - "iOS/FrameEncoder.swift"
+          - "iOS/H264Encoder.swift"
+          - "Audio/PCMCodec.swift"
+    dependencies:
+      - target: iPhoneBroadcast
+        embed: true
+        codeSign: true
+    settings:
+      base:
+        PRODUCT_NAME: ScreenMirror
+        PRODUCT_BUNDLE_IDENTIFIER: com.screenmirroring.phone
+        SDKROOT: iphoneos
+        SUPPORTED_PLATFORMS: "iphoneos iphonesimulator"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_UIStatusBarHidden: NO
+        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
+    # 注意：广播扩展想用 Bonjour 需要 com.apple.developer.networking.multicast（组播）权限，
+    # 而该权限在免费 Apple ID 下拿不到（描述文件不会包含它，Xcode 也没法自动开通），
+    # 扩展里的 DNS-SD 浏览会直接返回 kDNSServiceErr_NoAuth(-65555)。
+    # 所以扩展改用「单播 TCP 扫本机网段」来找接收端，不依赖任何特权权限。
+    info:
+      path: iPhoneMirror/Info.plist
+      properties:
+        CFBundleDisplayName: 投屏
+        CFBundleURLTypes:
+          - CFBundleURLName: com.screenmirroring.phone
+            CFBundleURLSchemes:
+              - screenmirror
+        NSLocalNetworkUsageDescription: 需要访问本地网络，才能把这台 iPhone 的画面投到电脑上。
+        NSBonjourServices:
+          - _mirrorscreen._tcp
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UILaunchScreen: {}
+
+  # ---------- iPhone 端：系统广播扩展（后台稳定投屏） ----------
+  iPhoneBroadcast:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: iPhoneBroadcast
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_NAME: ScreenMirrorBroadcast
+        PRODUCT_BUNDLE_IDENTIFIER: com.screenmirroring.phone.broadcast
+        SDKROOT: iphoneos
+        SUPPORTED_PLATFORMS: "iphoneos iphonesimulator"
+        SKIP_INSTALL: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+    # 同上：免费账号拿不到组播权限，扩展走网段扫描兜底，不加 entitlements。
+    info:
+      path: iPhoneBroadcast/Info.plist
+      properties:
+        CFBundleDisplayName: 投屏广播
+        NSLocalNetworkUsageDescription: 需要访问本地网络，才能把这台 iPhone 的画面投到电脑上。
+        # 必须与 Xcode「Broadcast Upload Extension」模板逐字一致：
+        # 扩展点是连字符的 com.apple.broadcast-services-upload，
+        # 且 RPBroadcastProcessMode 直接挂在 NSExtension 下（不能塞进 NSExtensionAttributes）。
+        # 写错任意一项，系统就不会注册该扩展，选择器里不会出现「投屏广播」。
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.broadcast-services-upload
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).BroadcastProcessor
+          RPBroadcastProcessMode: RPBroadcastProcessModeSampleBuffer
+
+schemes:
+  MacReceiver:
+    build:
+      targets:
+        MacReceiver: all
+    run:
+      config: Debug
+  iPhoneMirror:
+    build:
+      targets:
+        iPhoneMirror: all
+    run:
+      config: Debug
